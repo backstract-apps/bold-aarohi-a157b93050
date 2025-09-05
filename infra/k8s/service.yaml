@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: bold-aarohi-a157b93050-srv
+spec:
+  selector:
+    app: bold-aarohi-a157b93050
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
